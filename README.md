@@ -1,0 +1,1 @@
+ this analysis identifies key variables—such as season, weather, temperature, humidity, and wind speed—that affect rental patterns. Insights aim to guide operations, marketing strategies, and demand forecasting to improve ridership and revenue.
